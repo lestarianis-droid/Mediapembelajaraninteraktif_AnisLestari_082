@@ -1,0 +1,2 @@
+# Mediapembelajaraninteraktif_AnisLestari_082
+PEWARISAN SIFAT
